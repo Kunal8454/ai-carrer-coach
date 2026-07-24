@@ -1,0 +1,442 @@
+{
+  "apple": {
+    "name": "Apple",
+    "hindi_name": "सेब",
+    "season": "Temperate",
+    "sowing_month": "October-November",
+    "harvest_month": "June-August",
+    "water_requirement": "Medium",
+    "soil_type": "Well-drained loamy",
+    "temperature_range": "20-25°C",
+    "ph_range": "5.5-7.0",
+    "major_states": "Himachal Pradesh, J&K, Uttarakhand",
+    "description": "Temperate fruit crop requiring cool climate and well-drained soil",
+    "hindi_description": "ठंडी जलवायु वाला फल फसल जिसे अच्छी जल निकासी वाली मिट्टी चाहिए",
+    "pest_diseases": [
+      "Apple Scab",
+      "Woolly Aphid",
+      "Codling Moth"
+    ],
+    "market_price": "4000-8000 Rs/quintal"
+  },
+  "banana": {
+    "name": "Banana",
+    "hindi_name": "केला",
+    "season": "Kharif",
+    "sowing_month": "February-May",
+    "harvest_month": "12-15 months after planting",
+    "water_requirement": "Very High",
+    "soil_type": "Rich well-drained loamy",
+    "temperature_range": "25-35°C",
+    "ph_range": "6.0-7.5",
+    "major_states": "Tamil Nadu, Maharashtra, Gujarat",
+    "description": "Tropical fruit requiring high rainfall and warm climate",
+    "hindi_description": "उष्णकटिबंधीय फल जिसे अधिक वर्षा और गर्म जलवायु चाहिए",
+    "pest_diseases": [
+      "Panama Wilt",
+      "Sigatoka Leaf Spot",
+      "Banana Weevil"
+    ],
+    "market_price": "1500-3500 Rs/quintal"
+  },
+  "blackgram": {
+    "name": "Blackgram",
+    "hindi_name": "उड़द",
+    "season": "Kharif",
+    "sowing_month": "June-July",
+    "harvest_month": "October-November",
+    "water_requirement": "Low",
+    "soil_type": "Well-drained loamy",
+    "temperature_range": "25-35°C",
+    "ph_range": "6.0-7.5",
+    "major_states": "Madhya Pradesh, Maharashtra, UP",
+    "description": "Important pulse crop, drought resistant and nitrogen fixing",
+    "hindi_description": "महत्वपूर्ण दलहन फसल, सूखा प्रतिरोधक और नाइट्रोजन स्थिरीकरण",
+    "pest_diseases": [
+      "Yellow Mosaic Virus",
+      "Powdery Mildew",
+      "Leaf Curl"
+    ],
+    "market_price": "5000-8000 Rs/quintal"
+  },
+  "chickpea": {
+    "name": "Chickpea",
+    "hindi_name": "चना",
+    "season": "Rabi",
+    "sowing_month": "October-November",
+    "harvest_month": "February-March",
+    "water_requirement": "Low",
+    "soil_type": "Sandy loam",
+    "temperature_range": "15-25°C",
+    "ph_range": "6.0-8.0",
+    "major_states": "Madhya Pradesh, Rajasthan, Maharashtra",
+    "description": "Major Rabi pulse crop, excellent source of protein",
+    "hindi_description": "प्रमुख रबी दलहन फसल, प्रोटीन का बेहतरीन स्रोत",
+    "pest_diseases": [
+      "Fusarium Wilt",
+      "Ascochyta Blight",
+      "Pod Borer"
+    ],
+    "market_price": "4500-7000 Rs/quintal"
+  },
+  "coconut": {
+    "name": "Coconut",
+    "hindi_name": "नारियल",
+    "season": "Year-round",
+    "sowing_month": "June-December",
+    "harvest_month": "Throughout year (6-12 month cycle)",
+    "water_requirement": "Very High",
+    "soil_type": "Sandy loam, laterite",
+    "temperature_range": "27-32°C",
+    "ph_range": "5.2-8.0",
+    "major_states": "Kerala, Tamil Nadu, Karnataka",
+    "description": "Tropical palm crop requiring high humidity and coastal climate",
+    "hindi_description": "उष्णकटिबंधीय पाम फसल जिसे उच्च आर्द्रता चाहिए",
+    "pest_diseases": [
+      "Rhinoceros Beetle",
+      "Coconut Mite",
+      "Bud Rot"
+    ],
+    "market_price": "2000-4000 Rs/quintal"
+  },
+  "coffee": {
+    "name": "Coffee",
+    "hindi_name": "कॉफी",
+    "season": "Year-round",
+    "sowing_month": "June-August",
+    "harvest_month": "November-January",
+    "water_requirement": "High",
+    "soil_type": "Well-drained acidic loam",
+    "temperature_range": "15-28°C",
+    "ph_range": "5.0-6.5",
+    "major_states": "Karnataka, Kerala, Tamil Nadu",
+    "description": "Plantation crop requiring shade and acidic soil",
+    "hindi_description": "बागान फसल जिसे छाया और अम्लीय मिट्टी चाहिए",
+    "pest_diseases": [
+      "Coffee Rust",
+      "White Stem Borer",
+      "Berry Borer"
+    ],
+    "market_price": "8000-15000 Rs/quintal"
+  },
+  "cotton": {
+    "name": "Cotton",
+    "hindi_name": "कपास",
+    "season": "Kharif",
+    "sowing_month": "May-June",
+    "harvest_month": "October-December",
+    "water_requirement": "Medium",
+    "soil_type": "Black cotton soil",
+    "temperature_range": "25-35°C",
+    "ph_range": "6.0-8.0",
+    "major_states": "Gujarat, Maharashtra, Telangana",
+    "description": "Major fiber crop grown in warm tropical regions",
+    "hindi_description": "प्रमुख फाइबर फसल जो गर्म उष्णकटिबंधीय क्षेत्रों में उगती है",
+    "pest_diseases": [
+      "Bollworm",
+      "Whitefly",
+      "Cotton Leaf Curl Virus"
+    ],
+    "market_price": "5500-7000 Rs/quintal"
+  },
+  "grapes": {
+    "name": "Grapes",
+    "hindi_name": "अंगूर",
+    "season": "Zaid",
+    "sowing_month": "January-February",
+    "harvest_month": "March-May",
+    "water_requirement": "Medium",
+    "soil_type": "Well-drained sandy loam",
+    "temperature_range": "15-35°C",
+    "ph_range": "6.5-8.0",
+    "major_states": "Maharashtra, Karnataka, Tamil Nadu",
+    "description": "Viticulture crop requiring dry climate and pruning",
+    "hindi_description": "अंगूर की खेती जिसे सूखी जलवायु और छंटाई चाहिए",
+    "pest_diseases": [
+      "Downy Mildew",
+      "Powdery Mildew",
+      "Mealybug"
+    ],
+    "market_price": "3000-8000 Rs/quintal"
+  },
+  "jute": {
+    "name": "Jute",
+    "hindi_name": "जूट",
+    "season": "Kharif",
+    "sowing_month": "March-May",
+    "harvest_month": "July-September",
+    "water_requirement": "Very High",
+    "soil_type": "Alluvial loamy",
+    "temperature_range": "25-35°C",
+    "ph_range": "6.0-7.5",
+    "major_states": "West Bengal, Bihar, Assam",
+    "description": "Natural fiber crop requiring high rainfall and standing water",
+    "hindi_description": "प्राकृतिक फाइबर फसल जिसे अधिक वर्षा चाहिए",
+    "pest_diseases": [
+      "Jute Semilooper",
+      "Stem Rot",
+      "Root Knot Nematode"
+    ],
+    "market_price": "2500-4000 Rs/quintal"
+  },
+  "kidneybeans": {
+    "name": "Kidney Beans",
+    "hindi_name": "राजमा",
+    "season": "Rabi",
+    "sowing_month": "October-November",
+    "harvest_month": "January-February",
+    "water_requirement": "Medium",
+    "soil_type": "Well-drained loamy",
+    "temperature_range": "15-25°C",
+    "ph_range": "6.0-7.5",
+    "major_states": "J&K, Himachal Pradesh, NE States",
+    "description": "Cool-season legume grown in hilly regions",
+    "hindi_description": "शीत ऋतु की दलहन फसल जो पहाड़ी क्षेत्रों में उगती है",
+    "pest_diseases": [
+      "Angular Leaf Spot",
+      "Anthracnose",
+      "Bean Weevil"
+    ],
+    "market_price": "8000-12000 Rs/quintal"
+  },
+  "lentil": {
+    "name": "Lentil",
+    "hindi_name": "मसूर",
+    "season": "Rabi",
+    "sowing_month": "October-November",
+    "harvest_month": "February-March",
+    "water_requirement": "Low",
+    "soil_type": "Sandy loam",
+    "temperature_range": "15-25°C",
+    "ph_range": "6.0-8.0",
+    "major_states": "UP, Madhya Pradesh, Bihar",
+    "description": "Important Rabi pulse crop with low water needs",
+    "hindi_description": "कम पानी वाली महत्वपूर्ण रबी दलहन फसल",
+    "pest_diseases": [
+      "Rust",
+      "Ascochyta Blight",
+      "Aphid"
+    ],
+    "market_price": "5000-7000 Rs/quintal"
+  },
+  "maize": {
+    "name": "Maize",
+    "hindi_name": "मक्का",
+    "season": "Kharif",
+    "sowing_month": "June-July",
+    "harvest_month": "October-November",
+    "water_requirement": "Medium",
+    "soil_type": "Well-drained loamy",
+    "temperature_range": "20-30°C",
+    "ph_range": "6.0-7.5",
+    "major_states": "Karnataka, MP, Rajasthan",
+    "description": "Versatile cereal crop used as food and fodder",
+    "hindi_description": "बहुउपयोगी अनाज फसल जो भोजन और चारे दोनों के लिए",
+    "pest_diseases": [
+      "Fall Armyworm",
+      "Stem Borer",
+      "Maydis Leaf Blight"
+    ],
+    "market_price": "1800-2500 Rs/quintal"
+  },
+  "mango": {
+    "name": "Mango",
+    "hindi_name": "आम",
+    "season": "Zaid",
+    "sowing_month": "July-August",
+    "harvest_month": "April-July",
+    "water_requirement": "Medium",
+    "soil_type": "Well-drained loamy",
+    "temperature_range": "25-40°C",
+    "ph_range": "5.5-7.5",
+    "major_states": "UP, Andhra Pradesh, Maharashtra",
+    "description": "King of fruits, tropical evergreen tree crop",
+    "hindi_description": "फलों का राजा, उष्णकटिबंधीय सदाबहार पेड़ की फसल",
+    "pest_diseases": [
+      "Mango Hopper",
+      "Powdery Mildew",
+      "Anthracnose"
+    ],
+    "market_price": "3000-10000 Rs/quintal"
+  },
+  "mothbeans": {
+    "name": "Moth Beans",
+    "hindi_name": "मोठ",
+    "season": "Kharif",
+    "sowing_month": "July-August",
+    "harvest_month": "October-November",
+    "water_requirement": "Low",
+    "soil_type": "Sandy loam",
+    "temperature_range": "25-35°C",
+    "ph_range": "6.0-8.0",
+    "major_states": "Rajasthan, Gujarat, Maharashtra",
+    "description": "Drought-resistant pulse crop ideal for arid regions",
+    "hindi_description": "सूखा प्रतिरोधक दलहन फसल शुष्क क्षेत्रों के लिए आदर्श",
+    "pest_diseases": [
+      "Yellow Mosaic",
+      "Leaf Spot",
+      "Aphid"
+    ],
+    "market_price": "4000-6000 Rs/quintal"
+  },
+  "mungbean": {
+    "name": "Mung Bean",
+    "hindi_name": "मूंग",
+    "season": "Kharif",
+    "sowing_month": "June-July",
+    "harvest_month": "September-October",
+    "water_requirement": "Low",
+    "soil_type": "Well-drained loamy",
+    "temperature_range": "25-35°C",
+    "ph_range": "6.0-7.5",
+    "major_states": "Rajasthan, Maharashtra, MP",
+    "description": "Short-duration pulse crop, high protein content",
+    "hindi_description": "कम अवधि की दलहन फसल, उच्च प्रोटीन",
+    "pest_diseases": [
+      "Yellow Mosaic Virus",
+      "Cercospora Leaf Spot",
+      "Whitefly"
+    ],
+    "market_price": "6000-9000 Rs/quintal"
+  },
+  "muskmelon": {
+    "name": "Muskmelon",
+    "hindi_name": "खरबूजा",
+    "season": "Zaid",
+    "sowing_month": "February-March",
+    "harvest_month": "May-June",
+    "water_requirement": "Medium",
+    "soil_type": "Sandy loam",
+    "temperature_range": "25-35°C",
+    "ph_range": "6.0-7.5",
+    "major_states": "UP, Punjab, Rajasthan",
+    "description": "Summer fruit crop requiring warm dry conditions",
+    "hindi_description": "गर्मी का फल फसल जिसे गर्म सूखी परिस्थिति चाहिए",
+    "pest_diseases": [
+      "Powdery Mildew",
+      "Downy Mildew",
+      "Fruit Fly"
+    ],
+    "market_price": "2000-5000 Rs/quintal"
+  },
+  "orange": {
+    "name": "Orange",
+    "hindi_name": "संतरा",
+    "season": "Year-round",
+    "sowing_month": "July-August",
+    "harvest_month": "November-March",
+    "water_requirement": "Medium",
+    "soil_type": "Well-drained sandy loam",
+    "temperature_range": "15-30°C",
+    "ph_range": "5.5-7.0",
+    "major_states": "Maharashtra, MP, Punjab",
+    "description": "Citrus fruit crop, rich in Vitamin C",
+    "hindi_description": "खट्टे-मीठे फल वाली फसल, विटामिन सी से भरपूर",
+    "pest_diseases": [
+      "Citrus Canker",
+      "Leaf Miner",
+      "Blackfly"
+    ],
+    "market_price": "3000-6000 Rs/quintal"
+  },
+  "papaya": {
+    "name": "Papaya",
+    "hindi_name": "पपीता",
+    "season": "Year-round",
+    "sowing_month": "February-March",
+    "harvest_month": "8-10 months after planting",
+    "water_requirement": "Medium",
+    "soil_type": "Well-drained loamy",
+    "temperature_range": "25-35°C",
+    "ph_range": "6.0-7.0",
+    "major_states": "Andhra Pradesh, Gujarat, Karnataka",
+    "description": "Fast-growing tropical fruit with medicinal value",
+    "hindi_description": "तेजी से बढ़ने वाला उष्णकटिबंधीय फल जड़ी-बूटी के रूप में",
+    "pest_diseases": [
+      "Papaya Ring Spot Virus",
+      "Mealybug",
+      "Root Rot"
+    ],
+    "market_price": "2000-5000 Rs/quintal"
+  },
+  "pigeonpeas": {
+    "name": "Pigeon Peas",
+    "hindi_name": "अरहर",
+    "season": "Kharif",
+    "sowing_month": "June-July",
+    "harvest_month": "December-January",
+    "water_requirement": "Low",
+    "soil_type": "Well-drained sandy loam",
+    "temperature_range": "25-35°C",
+    "ph_range": "6.0-8.0",
+    "major_states": "Maharashtra, Karnataka, UP",
+    "description": "Major pulse crop, drought tolerant and protein-rich",
+    "hindi_description": "प्रमुख दलहन फसल, सूखा सहनशील और प्रोटीन से भरपूर",
+    "pest_diseases": [
+      "Fusarium Wilt",
+      "Sterility Mosaic",
+      "Pod Fly"
+    ],
+    "market_price": "5000-8000 Rs/quintal"
+  },
+  "pomegranate": {
+    "name": "Pomegranate",
+    "hindi_name": "अनार",
+    "season": "Year-round",
+    "sowing_month": "June-July",
+    "harvest_month": "October-January",
+    "water_requirement": "Low",
+    "soil_type": "Well-drained sandy loam",
+    "temperature_range": "25-35°C",
+    "ph_range": "6.5-8.0",
+    "major_states": "Maharashtra, Karnataka, Gujarat",
+    "description": "Drought-tolerant fruit crop with high market value",
+    "hindi_description": "सूखा सहनशील फल फसल जो उच्च बाजार मूल्य वाली है",
+    "pest_diseases": [
+      "Bacterial Blight",
+      "Fruit Borer",
+      "Wilt"
+    ],
+    "market_price": "5000-12000 Rs/quintal"
+  },
+  "rice": {
+    "name": "Rice",
+    "hindi_name": "चावल",
+    "season": "Kharif",
+    "sowing_month": "June-July",
+    "harvest_month": "October-November",
+    "water_requirement": "Very High",
+    "soil_type": "Clay loam, alluvial",
+    "temperature_range": "20-35°C",
+    "ph_range": "5.5-7.0",
+    "major_states": "West Bengal, UP, Punjab",
+    "description": "Staple food crop of India requiring flooded fields",
+    "hindi_description": "भारत की मुख्य भोजन फसल जिसे बाढ़ वाले खेत चाहिए",
+    "pest_diseases": [
+      "Blast Disease",
+      "Brown Spot",
+      "Stem Borer"
+    ],
+    "market_price": "2000-3500 Rs/quintal"
+  },
+  "watermelon": {
+    "name": "Watermelon",
+    "hindi_name": "तरबूज",
+    "season": "Zaid",
+    "sowing_month": "February-March",
+    "harvest_month": "May-June",
+    "water_requirement": "High",
+    "soil_type": "Sandy loam",
+    "temperature_range": "25-35°C",
+    "ph_range": "6.0-7.5",
+    "major_states": "UP, Rajasthan, Karnataka",
+    "description": "Summer fruit crop thriving in warm conditions",
+    "hindi_description": "गर्मी की फल फसल जो गर्म परिस्थितियों में अच्छी होती है",
+    "pest_diseases": [
+      "Fusarium Wilt",
+      "Powdery Mildew",
+      "Fruit Fly"
+    ],
+    "market_price": "1500-4000 Rs/quintal"
+  }
+}

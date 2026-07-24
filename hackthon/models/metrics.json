@@ -1,0 +1,26 @@
+{
+  "model_name": "RandomForestClassifier",
+  "accuracy": 0.9955,
+  "accuracy_pct": "99.55%",
+  "cv_accuracy": 0.9932,
+  "cv_std": 0.0025,
+  "best_params": {
+    "max_depth": null,
+    "min_samples_split": 2,
+    "n_estimators": 300
+  },
+  "n_samples": 2200,
+  "n_features": 7,
+  "n_classes": 22,
+  "classes": [
+    "apple", "banana", "blackgram", "chickpea", "coconut",
+    "coffee", "cotton", "grapes", "jute", "kidneybeans",
+    "lentil", "maize", "mango", "mothbeans", "mungbean",
+    "muskmelon", "orange", "papaya", "pigeonpeas", "pomegranate",
+    "rice", "watermelon"
+  ],
+  "n_estimators": 300,
+  "max_depth": null,
+  "random_state": 42,
+  "trained_at": "2026-06-25T00:00:00+00:00"
+}
